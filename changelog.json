@@ -10,6 +10,7 @@
         "New: hold the video down for 2x speed",
         "Fixed: subtitles no longer freeze after switching videos",
         "Fixed: Up Next queue works outside of playlists now"
+        "Fixed: Thumbnail preview properly positioned"
       ]
     },
     {
