@@ -1,0 +1,23 @@
+{
+  "latest": "3.1.0",
+  "entries": [
+    {
+      "version": "3.1.0",
+      "date": "2026-08-01",
+      "notes": [
+        "New: custom hotkeys, including a page-wide shortcut to open/close PiP",
+        "New: pick your own accent color, applied throughout the whole player",
+        "New: hold the video down for 2x speed",
+        "Fixed: subtitles no longer freeze after switching videos",
+        "Fixed: Up Next queue works outside of playlists now"
+      ]
+    },
+    {
+      "version": "3.0.0",
+      "date": "2026-07-01",
+      "notes": [
+        "Initial public release"
+      ]
+    }
+  ]
+}
