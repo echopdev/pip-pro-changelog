@@ -1,18 +1,19 @@
 {
   "latest": "3.1.0",
+  "notice": "\u26a0\ufe0f Known issue: some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP. This is actively being worked on.",
   "entries": [
     {
       "version": "3.1.0",
       "date": "2026-08-01",
       "notes": [
-        "NOTE: Currently issues with certain adblockers (ublock origin lite) with YouTube that cause ghost/double video, currently working on a fix",
         "<span class=\"tag-new\">New:</span> custom hotkeys, including a page-wide shortcut to open/close PiP",
         "<span class=\"tag-new\">New:</span> pick your own accent color, applied throughout the whole player",
         "<span class=\"tag-new\">New:</span> hold the video down for 2x speed",
         "<span class=\"tag-improved\">Improved:</span> settings now sync properly between the popup and the in-PiP panel",
         "<span class=\"tag-fix\">Fixed:</span> subtitles no longer freeze after switching videos",
         "<span class=\"tag-fix\">Fixed:</span> Up Next queue works outside of playlists now",
-        "<span class=\"tag-fix\">Fixed:</span> thumbnail preview properly positioned"
+        "<span class=\"tag-fix\">Fixed:</span> thumbnail preview properly positioned",
+        "<span class=\"tag-warning\">Known issue:</span> some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP \u2014 actively being worked on"
       ]
     },
     {
