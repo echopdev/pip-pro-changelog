@@ -15,7 +15,7 @@
         "<span class=\"tag-fix\">Fixed:</span> subtitles no longer freeze after switching videos",
         "<span class=\"tag-fix\">Fixed:</span> Up Next queue works outside of playlists now",
         "<span class=\"tag-fix\">Fixed:</span> thumbnail preview properly positioned",
-        "<span class=\"tag-warning\">Known issue:</span> some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP \u2014 actively being worked on"
+        "<span class=\"tag-warning\">Known issue:</span> some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP \u2014 actively being worked on. If this occurs, please refresh the page and try again, this is at first priority on fixing, sorry for the inconvenience!"
       ]
     },
     {
