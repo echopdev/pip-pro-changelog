@@ -1,6 +1,6 @@
 {
   "latest": "3.1.0",
-  "notice": "\u26a0\ufe0f Known issue: some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP. This is actively being worked on.",
+  "notice": "\u26a0\ufe0f Known issue: some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP. This is actively being worked on. Refresh the page if this occurs",
   "entries": [
     {
       "version": "3.1.0",
