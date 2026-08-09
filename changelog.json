@@ -1,25 +1,32 @@
 {
-  "latest": "3.1.0",
-  "notice": "\u26a0\ufe0f Known issue: some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP. This is actively being worked on. Refresh the page if this occurs",
+  "latest": "3.2",
+  "notice": "",
   "entries": [
     {
-      "version": "3.1.0",
-      "date": "2026-08-05",
+      "version": "3.2",
+      "date": "2026-08-09",
       "notes": [
-        "<span class=\"tag-new\">New:</span> UI Overhaul, more info, better design",
-        "<span class=\"tag-new\">New:</span> viewable patch notes",
-        "<span class=\"tag-new\">New:</span> custom hotkeys, including a page-wide shortcut to open/close PiP",
-        "<span class=\"tag-new\">New:</span> pick your own accent color, applied throughout the whole player, themes coming soon",
-        "<span class=\"tag-new\">New:</span> hold click video for 2x speed",
-        "<span class=\"tag-improved\">Improved:</span> settings now sync properly between the popup and the in-PiP panel",
-        "<span class=\"tag-fix\">Fixed:</span> subtitles no longer freeze after switching videos",
-        "<span class=\"tag-fix\">Fixed:</span> Up Next queue works outside of playlists now",
-        "<span class=\"tag-fix\">Fixed:</span> thumbnail preview properly positioned",
-        "<span class=\"tag-warning\">Known issue:</span> some ad blockers (like uBlock Origin Lite) can occasionally cause duplicate video/audio in PiP \u2014 actively being worked on. If this occurs, please refresh the page and try again, this is at first priority on fixing, sorry for the inconvenience!"
+        "<span class=\"tag-fix\">Fixed:</span> the duplicate video/audio issue that could occur when opening PiP. Tracked down and resolved, adblock extensions do not conflict anymore",
+        "<span class=\"tag-new\">New:</span> a PiP button built right into YouTube's own player controls, next to the fullscreen button",
+        "<span class=\"tag-improved\">Improved:</span> lighter and faster. Removed video checks that were no longer needed"
       ]
     },
     {
-      "version": "3.0.0",
+      "version": "3.1",
+      "date": "2026-08-01",
+      "notes": [
+        "<span class=\"tag-new\">New:</span> custom hotkeys, including a page-wide shortcut to open/close PiP",
+        "<span class=\"tag-new\">New:</span> pick your own accent color, applied throughout the whole player",
+        "<span class=\"tag-new\">New:</span> hold the video down for 2x speed",
+        "<span class=\"tag-new\">New:</span> a Refresh button (popup and in-PiP settings) to recover from stuck chapters or the duplicate video/audio issue without reloading the page",
+        "<span class=\"tag-improved\">Improved:</span> settings now sync properly between the popup and the in-PiP panel",
+        "<span class=\"tag-fix\">Fixed:</span> subtitles no longer freeze after switching videos",
+        "<span class=\"tag-fix\">Fixed:</span> Up Next queue works outside of playlists now",
+        "<span class=\"tag-fix\">Fixed:</span> thumbnail preview properly positioned"
+      ]
+    },
+    {
+      "version": "3.0",
       "date": "2026-07-01",
       "notes": [
         "Initial public release"
