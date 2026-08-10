@@ -3,7 +3,7 @@
   "notice": "",
   "entries": [
     {
-      "version": "UP COMING FEATURES",
+      "version": "3.2",
       "date": "2026-08-09",
       "notes": [
         "<span class=\"tag-fix\">Fixed:</span> the duplicate video/audio issue that could occur when opening PiP. Tracked down and resolved, adblock extensions do not conflict anymore",
