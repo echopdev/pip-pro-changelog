@@ -6,6 +6,7 @@
       "version": "3.2",
       "date": "2026-08-09",
       "notes": [
+        "<span class=\"tag-new\">New:</span> Features below will be published as soon as Google publishes the new update",
         "<span class=\"tag-fix\">Fixed:</span> the duplicate video/audio issue that could occur when opening PiP. Tracked down and resolved, adblock extensions do not conflict anymore",
         "<span class=\"tag-new\">New:</span> Auto-PiP system - automatically activates PiP when you switch tabs away from the video source (off by default, enable in settings)",
         "<span class=\"tag-new\">New:</span> PiP button in YouTube's own player controls, to the left of the fullscreen button",
