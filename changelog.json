@@ -9,6 +9,7 @@
         "<span class=\"tag-new\">New:</span> Redesigned the UI to be less cluttery",
         "<span class=\"tag-new\">New:</span> Auto-PiP system - automatically activates PiP when you switch tabs away from the video source (off by default, enable in settings)",
         "<span class=\"tag-new\">New:</span> PiP button in YouTube's own player controls, to the left of the fullscreen button",
+        "<span class=\"tag-new\">New:</span> scroll-wheel zoom inside the PiP window (off by default, enable in settings). Drag to move around while zoomed, double-click to reset",
         "<span class=\"tag-improved\">Improved:</span> lighter and faster. Removed video checks that were no longer needed",
         "<span class=\"tag-fix\">Fixed:</span> the duplicate video/audio issue that could occur when opening PiP. Tracked down and resolved, adblock extensions do not conflict anymore"
       ]
